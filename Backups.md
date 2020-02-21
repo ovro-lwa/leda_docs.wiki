@@ -1,0 +1,3 @@
+Backups are made of files on the the headnode (ledaovro). The backups are run using the script <tt>/home/leda/hgarsden/backup</tt> on ledaovro. The script is run from root's crontab (not leda) which can be accessed by running <tt>crontab -e</tt> or <tt>crontab -l</tt> as root (e.g. using sudo). There is a log produced in <tt>/home/leda/hgarsden/backup.log</tt>. Everything in /usr /etc /var /bin /lib /lib64 /sbin /opt and /home is copied using rsync. The reason for running as root is because permissions may not allow access when run as leda.
+
+There are two backup types: nightly and weekly. The nightly backups run around 4am and go into <tt>/nfs/data/europa2/data2/nightly</tt>. The weekly backups run at 2am on Monday and go into <tt>/nfs/data/europa1/data3/weekly</tt>.

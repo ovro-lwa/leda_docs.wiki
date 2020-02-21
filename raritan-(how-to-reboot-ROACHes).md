@@ -1,0 +1,1 @@
+https://github.com/ledatelescope/leda_docs/wiki/Access-web-GUIs-by-SSH
